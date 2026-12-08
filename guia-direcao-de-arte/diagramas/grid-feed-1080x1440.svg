@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="540" height="720" font-family="Montserrat, Arial, sans-serif">
+<rect width="1080" height="1440" fill="#FFDCAF"/>
+<rect x="80.0" y="80" width="133.3" height="1280" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="237.3" y="80" width="133.3" height="1280" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="394.7" y="80" width="133.3" height="1280" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="552.0" y="80" width="133.3" height="1280" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="709.3" y="80" width="133.3" height="1280" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="866.7" y="80" width="133.3" height="1280" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="80" y="80" width="920" height="1280" fill="none" stroke="#023B69" stroke-width="3" stroke-dasharray="14 10"/>
+<rect x="80" y="120" width="920" height="160" fill="#FFFFFF" fill-opacity=".85" rx="16"/>
+<text x="108" y="212.0" font-size="34" font-weight="700" fill="#023B69">Zona da marca Pró-Alfa RN</text>
+<rect x="80" y="320" width="920" height="560" fill="#FFF4E6" fill-opacity=".85" rx="16"/>
+<text x="108" y="612.0" font-size="34" font-weight="700" fill="#023B69">Título e mensagem principal</text>
+<rect x="80" y="920" width="920" height="300" fill="#FFF4E6" fill-opacity=".85" rx="16"/>
+<text x="108" y="1082.0" font-size="34" font-weight="700" fill="#023B69">Imagem / dado / chamada</text>
+<rect x="80" y="1240" width="920" height="120" fill="#FFFFFF" fill-opacity=".85" rx="16"/>
+<text x="108" y="1312.0" font-size="34" font-weight="700" fill="#023B69">Barra de assinaturas institucionais</text>
+<text x="80" y="56" font-size="30" font-weight="700" fill="#023B69">Feed 1080 × 1440 · margem 80 · 6 colunas · calha 24</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="960" height="540" font-family="Montserrat, Arial, sans-serif">
+<rect width="1920" height="1080" fill="#FFDCAF"/>
+<rect x="96.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="242.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="388.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="534.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="680.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="826.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="972.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="1118.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="1264.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="1410.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="1556.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="1702.0" y="96" width="122.0" height="888" fill="#00AF7C" fill-opacity=".14"/>
+<rect x="96" y="96" width="1728" height="888" fill="none" stroke="#023B69" stroke-width="3" stroke-dasharray="14 10"/>
+<rect x="96" y="140" width="1728" height="150" fill="#FFFFFF" fill-opacity=".85" rx="16"/>
+<text x="124" y="227.0" font-size="34" font-weight="700" fill="#023B69">Marca + título</text>
+<rect x="96" y="320" width="1728" height="520" fill="#FFF4E6" fill-opacity=".85" rx="16"/>
+<text x="124" y="592.0" font-size="34" font-weight="700" fill="#023B69">Conteúdo</text>
+<rect x="96" y="870" width="1728" height="114" fill="#FFFFFF" fill-opacity=".85" rx="16"/>
+<text x="124" y="939.0" font-size="34" font-weight="700" fill="#023B69">Assinaturas institucionais</text>
+<text x="96" y="72" font-size="30" font-weight="700" fill="#023B69">16:9 1920 × 1080 · margem 96 · 12 colunas · calha 24</text>
+</svg>
