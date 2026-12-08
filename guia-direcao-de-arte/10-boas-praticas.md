@@ -23,6 +23,20 @@
 - Infantilizar: personagens, balões de quadrinho, fontes "escolares" ou de giz.
 - Encher a peça: se precisa de mais de 60 palavras, vira carrossel ou legenda.
 
+## Correções que as peças publicadas pedem
+
+| Problema observado | Peça | Correção |
+| --- | --- | --- |
+| Erro de digitação: "Ensino Fundamentla" | Convite IV Módulo | Revisão ortográfica obrigatória antes de publicar |
+| Grafia "Pro-Álfa RN" | Chegamos no Instagram | Sempre **Pró-Alfa RN** |
+| Texto com contorno preto e efeito de adesivo | Convite, Resultados | Texto chapado; placa de fundo se faltar contraste |
+| Sombra projetada em botão | Chegamos no Instagram | Botão chapado |
+| Logos dos parceiros sobre formas coloridas | Programação | Barra de assinaturas sempre em fundo liso |
+| Texto branco pequeno sobre verde claro | Resultados | Texto marinho, ou branco sobre placa marinho |
+| Fontes humanistas condensadas fora do sistema | Convite, Chegamos no Instagram | Montserrat e Nunito Sans |
+| Formato 4:5 ou quadrado | Várias | Padrão atual: **3:4 (1080 × 1440)** |
+| Fotos com aparência de IA ou de banco genérico | Resultados, Instagram, Chamada Pública | Fotos reais da rede do RN |
+
 ## Teste final (antes de entregar)
 
 1. **Reconhecimento:** sem ler nada, dá para saber que é Pró-Alfa RN?

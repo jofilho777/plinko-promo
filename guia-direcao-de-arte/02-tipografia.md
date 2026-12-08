@@ -37,11 +37,34 @@ Para 1920 px de largura (16:9), multiplicar os tamanhos por cerca de 1,1. Em imp
 - **Caixa-baixa** (só a primeira letra maiúscula) para mensagens próximas e acolhedoras.
 - **Destaque em cor** de uma palavra ou parte do título, como "Mediação:" em verde seguido do nome em grafite.
 
+## Silabação, a assinatura tipográfica (OBSERVADO)
+
+Nas peças de Dia do Professor e Dia do Estudante, a palavra principal aparece **quebrada em sílabas**, uma por linha, em tamanho gigante (cerca de 1/6 da altura da peça) e em azul-alfa. É o recurso tipográfico mais próprio da marca: transforma o ato de alfabetizar em forma.
+
+- Usar em **uma palavra por peça**: a homenageada ou a palavra-tema.
+- Separação **silábica correta**, conforme a gramática (pro-fes-sor, es-tu-dan-te, al-fa-be-ti-za-ção). Agrupar sílabas por equilíbrio visual é permitido ("Estu / dan / te"), mas nunca quebrar fora da fronteira silábica.
+- Peso **ExtraBold/Black** e entrelinha apertada (0,9).
+- Opcional: um raio de sol no lugar do ponto final ou ao lado da última sílaba.
+- **PROPOSTA:** estender a carrosséis pedagógicos e campanhas, sempre com uma única palavra.
+
+Observação: a peça do Dia do Professor usa uma fonte de exibição mais estilizada (ganchos no "r" e no "f"), diferente da sans geométrica do Dia do Estudante. Para manter a família, recomendo **uma única fonte de exibição** em toda a série. Enquanto a fonte original não for confirmada, usar Montserrat Black.
+
+## Marca-texto (OBSERVADO)
+
+Fundo de cor chapada atrás de uma palavra ou de um número, como um marca-texto:
+
+- horários da programação em azul, com texto branco;
+- "PROGRAMAÇÃO" em azul;
+- o rótulo "FELIZ DIA DO" em laranja.
+
+É uma variação curta da faixa de título. Usar em rótulos e dados de 1 a 3 palavras, com o texto sempre marinho ou branco conforme a tabela de contraste. Sobre laranja, usar **marinho**, não branco.
+
 ## Regras
 
 - No máximo **dois pesos por bloco** e **três tamanhos por peça**.
 - Títulos com até cerca de 8 palavras por linha de faixa e no máximo 4 faixas.
 - Alinhamento preferencial **à esquerda**. Centralizado só em peças de 1 ou 2 linhas (datas comemorativas, capas).
-- Não usar texto vazado, contorno, sombra ou efeito 3D em letra.
+- Não usar texto vazado, contorno, sombra ou efeito 3D em letra. O estilo "adesivo" (branco com contorno preto) de "CONVITE" e "Resultados da Alfabetização" fica **descontinuado**: em fundo verde, usar texto branco sem contorno, numa placa marinho se faltar contraste.
+- Não misturar famílias. Algumas peças usam uma sans humanista condensada ("Chegamos no Instagram", Convite), fora do sistema. Ficam só Montserrat (títulos) e Nunito Sans (texto).
 - Não usar itálico decorativo. Itálico só para títulos de obras.
 - Acentuação e cedilha conferidas sempre: é o idioma da alfabetização.

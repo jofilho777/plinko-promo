@@ -15,6 +15,12 @@
 4. **Autorização de uso de imagem**, sobretudo de crianças. Na dúvida, usar mãos, materiais, costas ou plano aberto.
 5. **Não gerar pessoas por IA** nem usar fotos que pareçam geradas: pele plastificada, mãos estranhas, luz perfeita demais.
 
+## Diagnóstico das peças publicadas
+
+- Várias fotos têm **aparência de banco de imagem ou de geração por IA**: pele uniforme e brilhante, luz de estúdio, crianças em pose idêntica, fundo genérico (por exemplo, "Resultados da Alfabetização", "Chegamos no Instagram", Chamada Pública). Isso enfraquece a credibilidade de uma política pública. A prioridade é trocar por **fotos reais da rede do RN**.
+- Pontos fortes a manter: o olhar para a câmera, o sorriso espontâneo, a pessoa segurando um **livro de literatura real** (Dia do Professor) e a diversidade étnica.
+- Peças sobre resultados e territórios do RN pedem fotos de **escolas e municípios potiguares**. Crianças genéricas não representam o dado.
+
 ## Ajustes técnicos
 
 - Luz natural e calorosa, com balanço levemente quente. Saturação natural, sem filtro.

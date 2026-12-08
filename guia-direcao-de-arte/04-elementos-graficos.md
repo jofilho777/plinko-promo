@@ -29,6 +29,20 @@
 | **Cartão com contorno** | Retângulo de raio 40 px com contorno verde-alfa de 4 px, sem preenchimento, ligado à foto circular |
 | **Lápis 3D** | Lápis fotográfico ou 3D usado como objeto de cena (Selo CNCA) |
 
+## Elementos observados nas peças publicadas
+
+| Elemento | Descrição | Onde |
+| --- | --- | --- |
+| **Janela** | Placa areia com **cantos superiores arredondados** (raio grande, cerca de 80 px) e, no topo, a data em verde ("15 OUT", "11 AGOSTO") à esquerda e os ícones de janela (— ▢ ×) em verde à direita. Remete à tela de computador e ao ambiente virtual de aprendizagem. | Dia do Professor, Dia do Estudante |
+| **Quadriculado de caderno** | Grade fina de cerca de 40 px, com linhas 6–8% mais escuras que o fundo, sobre areia ou verde | Convite, Resultados, Janela |
+| **Raio de sol como auréola** | Raio de sol grande atrás da cabeça da pessoa, parcialmente coberto por ela | Dia Nacional da Alfabetização |
+| **Faixa superior de formas** | Faixa de cerca de 10% da altura no topo, com formas chapadas lado a lado (verde com o logo branco, lilás, laranja, azul) | Dia Nacional, Programação |
+| **Bloco de data** | Retângulo azul-alfa encostado na margem esquerda, com o dia gigante em branco e o mês e o horário em caixa-alta | Programação |
+| **Caixa de agenda** | Contorno de 4 px em azul, raio de cerca de 40 px, com uma aba-pílula azul no topo ("SALVE NA AGENDA") e ícones lineares azuis (calendário, relógio, local) | Convite |
+| **Tabela de programação** | Horário em marca-texto azul, fio vertical e fios horizontais finos em cinza | Programação |
+| **Contador de carrossel** | Pílula verde escura com "1/9" no canto superior direito | Resultados |
+| **Mockup de celular** | Tela branca com contorno laranja, usada como moldura de conteúdo | Chegamos no Instagram |
+
 ## Elementos propostos
 
 | Elemento | Uso |
@@ -48,4 +62,5 @@
 - Ângulos livres, mas sem girar formas a cada peça só por variar. Mantenha a energia.
 - **Peças institucionais e de dados:** reduzir a 1 ou 2 formas e um raio de sol parcial.
 - **Peças festivas e de celebração:** fundo oficial completo.
-- Nunca sobre rosto, texto ou logo.
+- Nunca sobre rosto, texto ou logo. Na Programação, as formas passam por trás dos logos dos parceiros e comprometem a leitura: a barra de assinaturas precisa de **fundo liso** (placa areia ou branca).
+- O quadriculado é sempre **sutil**. Se competir com o texto, remover.

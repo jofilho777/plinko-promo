@@ -12,6 +12,7 @@
 | **Colorida**: "Pró" e raios em laranja-sol, "Alfa" em azul-alfa, "RIO GRANDE DO NORTE" em grafite | Thumb da Live 1, sobre placa areia | Fundos claros (areia, creme, branco) |
 | **Branca**: tudo em branco, com descritivo à direita | Selo CNCA, sobre foto azul | Fundos escuros, azuis ou fotográficos com área calma |
 | **Compacta**: logo com "RIO GRANDE DO NORTE" abaixo, sem "Política Territorial…" | Thumb da Live 1 | Espaços pequenos e formatos horizontais |
+| **Símbolo branco** (só "Pró Alfa" com os raios, sem descritivo) | Faixa superior verde (Dia Nacional, Programação) | Sobre verde-alfa, quando o descritivo já aparece em outro lugar ou a peça é de série |
 
 **Regras:**
 
@@ -29,6 +30,10 @@ Composição observada (Selo CNCA e Live 1, 2024):
 
 - **Linha 1:** FGV DGPE · Undime RN · Governo do RN (SEEC) · Compromisso Nacional Criança Alfabetizada | Ministério da Educação · Governo Federal
 - **Linha 2:** UERN · IFRN · Instituto Kennedy · UFERSA · UFRN
+
+Variação observada em 2025 (Dia Nacional da Alfabetização, Convite, Programação): as universidades na **primeira linha** (UFRN · IFRN · UFERSA · UERN · Instituto Kennedy) e FGV · Undime · Governo do RN · CNCA | MEC · Governo Federal na segunda. Às vezes numa faixa branca de largura total, às vezes numa placa branca ou areia arredondada.
+
+Grafia: a marca é **Pró-Alfa RN**, com acento no "Pró" e sem acento no "Alfa". A peça "Chegamos no Instagram" grafou "Pro-Álfa RN": é erro e não deve se repetir.
 
 A Chamada Pública usou uma versão reduzida: Undime RN · Governo do RN · Criança Alfabetizada · Governo Federal.
 

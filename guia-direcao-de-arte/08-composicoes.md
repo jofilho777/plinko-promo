@@ -4,6 +4,8 @@ Seis famílias de layout. Todas pertencem ao mesmo sistema (paleta, formas, faix
 
 ![Referência: Selo CNCA](/_blob/567083941a5145c360bd86d8b412a175)
 
+Resumo: **A, B e C** vêm dos arquivos oficiais e das primeiras peças; **G, H e I**, das peças publicadas no Instagram; **D, E e F** são propostas.
+
 ## A · Moldura geométrica (OFICIAL)
 
 O fundo oficial: campo areia ao centro, formas nas bordas e conteúdo dentro do campo.
@@ -20,6 +22,23 @@ Placa do logo no canto, faixa de formas lateral, título do programa em caixa-al
 **Para:** lives, webinários, mesas, formações com convidados.
 
 ![Referência: Live 1](/_blob/806a452f1b96a736421ff8cb5c6669ed)
+
+## G · Janela comemorativa (OBSERVADO: Dia do Professor, Dia do Estudante)
+
+![Referência: Dia do Professor](/_blob/4d373f64730d1b338a511e569549f613)
+
+A **janela** areia ocupa cerca de metade da largura à esquerda, de cima até perto da base, com a data e os ícones no topo, o logo colorido, o rótulo laranja "FELIZ DIA DO" e a palavra em sílabas. À direita fica a foto da pessoa, com círculo vermelho e bloco azul atrás. Nos cantos, formas verde e laranja aparecem por trás da janela. A barra de assinaturas fica sobre a foto, na base.
+**Para:** datas comemorativas, em série. É o modelo mais maduro da marca: manter como padrão de datas.
+
+## H · Faixa superior (OBSERVADO: Dia Nacional da Alfabetização, Programação)
+
+Faixa de formas no topo com o símbolo branco sobre verde, título em caixa-alta azul centralizado, conteúdo (foto com auréola de sol ou tabela) e barra de assinaturas na base.
+**Para:** datas institucionais, programações, agendas e comunicados com muita informação.
+
+## I · Agenda (OBSERVADO: Convite, Programação)
+
+Fundo areia quadriculado, logo colorido, título, texto de contexto e **caixa de agenda** com data, horário e local em ícones, ou bloco de data com tabela de programação.
+**Para:** convites, programações e lembretes de evento.
 
 ## D · Dado em destaque (PROPOSTA)
 
