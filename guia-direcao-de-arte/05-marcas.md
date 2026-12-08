@@ -55,6 +55,27 @@
 - **não recortar o fundo** à mão: a borda fica serrilhada e altera o desenho;
 - as cores sofreram desvio na captura (laranja ≈ #EAA240, azul ≈ #3571AF, contra #F59D1A e #1173B3 no PNG oficial). Para peças finais, preferir os arquivos originais.
 
+## Versões para fundo escuro (kit de logo, recebido em 08/12/2026)
+
+As quatro versões aparecem sobre **índigo #23294D**, que é o fundo escuro oficial do logo: símbolo, horizontal, vertical e uma **vertical compacta** (só "RIO GRANDE DO NORTE" sob o símbolo, sem "Política Territorial…").
+
+![Horizontal fundo índigo](/_blob/94de4ffc49de69ffcc9568bf1cd11549)
+
+| Arquivo (recorte da captura) | Versão |
+| --- | --- |
+| `logo-proalfa-horizontal-fundo-indigo.jpg` | Horizontal, descritivo creme |
+| `logo-proalfa-vertical-fundo-indigo.jpg` | Vertical, descritivo creme |
+| `logo-proalfa-vertical-compacta-fundo-indigo.jpg` | Vertical compacta: símbolo + "RIO GRANDE DO NORTE" |
+| `logo-proalfa-simbolo-fundo-indigo.jpg` | Símbolo isolado |
+
+**O que isso confirma:**
+
+- **O índigo é o par oficial do logo.** O mesmo tom aparece no descritivo das versões claras e no fundo das versões escuras. Daqui em diante, ele é o escuro preferencial sempre que o logo colorido estiver sobre fundo escuro.
+- **Sobre índigo o "Alfa" azul funciona**, por ser forma grande: contraste de 2,8:1, aceitável para símbolo e não para texto. Sobre marinho #023B69 (2,25:1) ou azul-alfa, não. Portanto: logo colorido sobre fundo escuro, **só sobre índigo**.
+- A **vertical compacta** substitui a "compacta" observada na Live 1: agora há arquivo de referência.
+
+São recortes de uma captura de tela (JPEG, com fundo índigo chapado). Servem para aplicar **sobre índigo** e como referência. Para produção, continuam pendentes os PNG transparentes ou SVG.
+
 ## Mapa de versões por fundo
 
 | Fundo | Versão indicada | Situação do arquivo |
@@ -62,7 +83,8 @@
 | Branco | Horizontal, vertical ou símbolo com descritivo escuro | Disponível (JPEG) |
 | Areia, creme | Horizontal ou vertical com descritivo escuro | **Falta PNG transparente** |
 | Verde-alfa | Colorida com descritivo creme | Disponível (PNG transparente) |
-| Marinho, azul-alfa, fotos | Versão branca (monocromática) | **Não recebida** |
+| Índigo #23294D | Colorida com descritivo creme (horizontal, vertical, compacta ou símbolo) | Disponível (recortes JPEG sobre índigo; PNG transparente da horizontal) |
+| Marinho, azul-alfa, fotos | Versão branca (monocromática) | **Não recebida**. Até lá: placa índigo ou branca atrás do logo colorido |
 | Impressão 1 cor | Versão monocromática | **Não recebida** |
 
 ## Logo Pró-Alfa RN: versões e regras
@@ -76,7 +98,7 @@
 | --- | --- | --- |
 | **Colorida**: "Pró" e raios em laranja-sol, "Alfa" em azul-alfa, "RIO GRANDE DO NORTE" em grafite | Thumb da Live 1, sobre placa areia | Fundos claros (areia, creme, branco) |
 | **Branca**: tudo em branco, com descritivo à direita | Selo CNCA, sobre foto azul | Fundos escuros, azuis ou fotográficos com área calma |
-| **Compacta**: logo com "RIO GRANDE DO NORTE" abaixo, sem "Política Territorial…" | Thumb da Live 1 | Uso antigo, sem arquivo oficial recebido. Preferir a versão vertical ou o símbolo. |
+| **Compacta**: logo com "RIO GRANDE DO NORTE" abaixo, sem "Política Territorial…" | Thumb da Live 1 | Oficial: vertical compacta do kit (ver Versões para fundo escuro). Espaços pequenos e verticais. |
 | **Símbolo branco** (só "Pró Alfa" com os raios, sem descritivo) | Faixa superior verde (Dia Nacional, Programação) | Sobre verde-alfa, quando o descritivo já aparece em outro lugar ou a peça é de série |
 
 **Regras:**

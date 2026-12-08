@@ -71,6 +71,7 @@ O equilíbrio desejado é **cor nas bordas e clareza no centro**: alegria contid
 ## Resumo rápido para produção
 
 - Formato padrão de feed: **1080 × 1440 px (3:4)**.
+- Escuro oficial do logo: **índigo #23294D**, fundo escuro preferencial com o logo colorido.
 - Texto principal em **marinho #023B69** ou **grafite #3F3D40** sobre **areia #FFDCAF**, **creme #FFF4E6** ou branco.
 - Sobre laranja, texto **marinho**, nunca branco.
 - Verde como texto só na versão **verde-texto #00704F**.
@@ -82,7 +83,7 @@ O equilíbrio desejado é **cor nas bordas e clareza no centro**: alegria contid
 
 ## Pendências: o que preciso receber para fechar o sistema
 
-1. **Arquivos finais do logo.** Já recebi as versões horizontal, vertical, símbolo (JPEG com fundo branco) e colorida com descritivo creme (PNG transparente). Faltam as **versões com descritivo escuro em PNG transparente ou SVG**, para aplicar sobre areia, creme e fotos, e a **versão branca ou monocromática**.
+1. **Arquivos finais do logo.** Já recebi as versões horizontal, vertical, símbolo (JPEG com fundo branco) e colorida com descritivo creme (PNG transparente). Também recebi o kit sobre fundo índigo (símbolo, horizontal, vertical e vertical compacta, em captura). Faltam os **arquivos de produção em PNG transparente ou SVG** de todas as versões, sobretudo com descritivo escuro para areia e creme, e a **versão branca ou monocromática**.
 2. **Nome da fonte original** usada no logo e nos títulos. Ela aparece nos PSDs. Até a confirmação, o guia adota **Montserrat**, a família compatível mais próxima, como PROPOSTA.
 3. **Logos dos parceiros** em alta resolução e a **ordem oficial da barra de assinaturas** (ver seção Marcas).
 4. **Banco de fotos reais** das formações e escolas, com autorização de uso de imagem.

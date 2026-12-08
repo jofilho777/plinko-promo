@@ -14,11 +14,17 @@
 | `vermelho` | **#FF382D** | Círculos e formas |
 | `lilas` | **#C880B9** | Retângulos de apoio, em pequena proporção |
 
+## Cor do kit de logo
+
+| Token | HEX | Papel |
+| --- | --- | --- |
+| `indigo` | **#23294D** | Fundo das versões do logo para fundo escuro e cor do descritivo nas versões para fundo claro. É o **escuro oficial da marca**. Medido em captura de tela; confirmar no arquivo vetorial. |
+
 ## Cores observadas nas peças
 
 | Token | HEX | Onde aparece |
 | --- | --- | --- |
-| `marinho` | **#023B69** | Faixas de título do Selo CNCA; cor de texto principal |
+| `marinho` | **#023B69** | Faixas de título do Selo CNCA; cor de texto principal. **Aproximar do índigo** quando estiver junto do logo (ver Marcas) |
 | `azul-titulo` | **#005C92** | Títulos em caixa-alta da Live 1 |
 | `grafite` | **#3F3D40** | Nomes e créditos da Live 1 |
 | `vermelho-destaque` | **#E11011** | "LIVE 1" e faixas da Chamada Pública |
@@ -47,6 +53,9 @@
 | azul-titulo sobre areia | 5,5:1 | qualquer tamanho |
 | verde-texto sobre areia | 4,7:1 | qualquer tamanho |
 | branco sobre marinho | 11,5:1 | qualquer tamanho |
+| creme do logo (#FEE6CC) sobre índigo | 11,8:1 | qualquer tamanho |
+| laranja-sol sobre índigo | 6,6:1 | qualquer tamanho |
+| branco sobre índigo | 14,2:1 | qualquer tamanho |
 | branco sobre azul-alfa | 5,0:1 | qualquer tamanho |
 | marinho sobre laranja-sol | 5,5:1 | qualquer tamanho |
 | branco sobre vermelho-destaque | 4,9:1 | qualquer tamanho |
