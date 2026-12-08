@@ -1,6 +1,41 @@
 # Aplicação das marcas
 
-## Logo Pró-Alfa RN (OFICIAL; descrito a partir das aplicações)
+## Arquivo oficial recebido
+
+![Logo Pró-Alfa RN](/_blob/c92fb6579195c0787d0d2c346994f046)
+
+`logo-proalfa-colorido-descritivo-claro.png` (arquivo enviado: `PRO-ALFA_tela-2.png`). PNG de 840 × 672 px com fundo transparente. **Versão colorida com descritivo em creme.**
+
+**Cores do logo, medidas no arquivo** (são do logo e não se alteram; podem diferir levemente da paleta por conversão CMYK→RGB):
+
+| Parte | HEX no arquivo | Cor de paleta equivalente |
+| --- | --- | --- |
+| "Pró", acento e raios laranja | #F59D1A | laranja-sol #FF9E00 |
+| Raios coral, alternados com os laranja | #EE7548 | coral #FF7643 |
+| "Alfa" e lápis | #1173B3 | azul-alfa #0074B8 |
+| Ponta do lápis | coral | coral |
+| Descritivo ("Política Territorial…" e "RIO GRANDE DO NORTE") | #FEE6CC | creme claro |
+
+**Construção, medida no arquivo:**
+
+- O **símbolo** ("Pró Alfa", lápis e 9 raios em arco) é quase quadrado (247 × 241 px).
+- O **descritivo** fica à direita, alinhado pela base de "Alfa", a uma distância de cerca de 0,6 × a altura do "P".
+- Altura do "P" de "Pró" (unidade **P**): cerca de 26% da largura do símbolo (64 px neste arquivo).
+
+**Em que fundo usar esta versão** (teste abaixo):
+
+![Teste do logo sobre os fundos da marca](/_blob/a45c35f5247c481d8cd6ddf63221c590)
+
+| Fundo | Resultado | Uso |
+| --- | --- | --- |
+| **verde-alfa** | Símbolo e descritivo legíveis | **Recomendado**: fundo ideal desta versão |
+| foto escura ou média, com área calma | Bom, se a área atrás de "Alfa" não for azul | Permitido, com teste |
+| marinho, azul-alfa | "Alfa" em azul desaparece | **Não usar** |
+| branco, creme, areia | O descritivo creme desaparece | **Não usar** |
+
+Para fundos claros, a marca precisa da **versão com descritivo escuro** (marinho ou grafite), que aparece na Live 1 e no Dia do Professor. Para fundos azuis e fotos, precisa da **versão branca** (Selo CNCA). Esses arquivos ainda não foram recebidos.
+
+## Logo Pró-Alfa RN: versões e regras
 
 - **Composição:** "Pró" sobre "Alfa", com o "l" de "Alfa" desenhado como um lápis e **raios de sol** curtos em arco à direita do "ó".
 - **Assinatura descritiva:** "Política Territorial de / Alfabetização de Crianças" e, abaixo, "RIO GRANDE DO NORTE" em caixa-alta espaçada.
@@ -17,8 +52,9 @@
 **Regras:**
 
 - Usar **só arquivos originais**. Nunca redesenhar, redigitar, distorcer, recolorir fora das versões, rotacionar, aplicar sombra, contorno ou efeito, nem separar o lápis ou os raios.
-- **Área de proteção (PROPOSTA):** espaço livre ao redor igual à altura do "P" de "Pró".
-- **Tamanho mínimo (PROPOSTA):** 180 px de largura no digital e 30 mm no impresso. Abaixo disso, usar a versão compacta.
+- **Área de proteção (PROPOSTA):** espaço livre de **1 P** (altura do "P" de "Pró") em todos os lados, medido a partir do raio mais externo.
+- **Tamanho mínimo (PROPOSTA):** logo com descritivo a partir de **360 px** de largura total no digital (60 mm no impresso), para o descritivo continuar legível. Abaixo disso, usar **só o símbolo**, com no mínimo 120 px (20 mm).
+- Os raios fazem parte do símbolo: não remover, não reposicionar e não animar separadamente sem orientação de marca.
 - **Posição preferencial:** canto superior esquerdo, ou centro superior nos stories. Uma única vez por peça. Em carrosséis, na capa e no último card. Nos cards intermediários, opcional e pequeno.
 - Sobre foto, apenas em área calma. Se faltar contraste, colocar sobre a **placa areia**.
 
