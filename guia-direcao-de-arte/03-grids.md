@@ -7,7 +7,7 @@ Unidade-base de **8 px**: todo espaçamento é múltiplo de 8 (PROPOSTA, coerent
 ![Grid feed](diagramas/grid-feed-1080x1440.svg)
 
 - Margem externa de **80 px**, com 6 colunas e calha de 24 px.
-- Zonas, de cima para baixo: marca (cerca de 160 px), mensagem principal, imagem, dado ou chamada e barra de assinaturas (cerca de 120 px).
+- Zonas, de cima para baixo: marca (cerca de 160 px), mensagem principal, imagem, dado ou chamada e rodapé opcional (link, data ou @proalfarn, cerca de 80 px). **Por ora, sem barra de parceiros** (decisão da equipe, 08/12/2026).
 - As formas geométricas **podem sangrar** além da margem. Texto, logos e rostos **nunca**.
 
 ## Stories e reels 1080 × 1920 (9:16)
@@ -16,14 +16,14 @@ Unidade-base de **8 px**: todo espaçamento é múltiplo de 8 (PROPOSTA, coerent
 
 - Margem lateral de 80 px.
 - **Área segura:** 250 px livres no topo e 340 px na base, sem texto ou logo.
-- A barra de assinaturas fica logo acima da área segura inferior.
+- O rodapé opcional (link, data ou @proalfarn) fica logo acima da área segura inferior.
 
 ## 16:9, 1920 × 1080 (thumbs, capas de vídeo, slides, telões)
 
 ![Grid 16:9](diagramas/grid-16x9-1920x1080.svg)
 
 - Margem de 96 px, 12 colunas e calha de 24 px.
-- Padrão observado na Live 1: **placa do logo** no canto superior esquerdo, **formas** numa faixa vertical à esquerda, conteúdo nas colunas 4 a 12 e assinaturas em duas linhas no rodapé.
+- Padrão observado na Live 1: **placa do logo** no canto superior esquerdo, **formas** numa faixa vertical à esquerda, conteúdo nas colunas 4 a 12 e assinaturas em duas linhas no rodapé. Por ora, o rodapé fica livre ou com link e data.
 
 ## Espaçamentos
 
@@ -39,4 +39,4 @@ Unidade-base de **8 px**: todo espaçamento é múltiplo de 8 (PROPOSTA, coerent
 
 - Um **eixo dominante** por peça, de preferência a margem esquerda.
 - O logo alinha pela altura da caixa do símbolo com a primeira linha de conteúdo ou com a margem.
-- Barra de assinaturas centralizada horizontalmente, com logos alinhados pela **linha de base visual**, não pelo topo.
+- Rodapé (quando houver) alinhado à margem esquerda, em Outfit 400, sem placa.

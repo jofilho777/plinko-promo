@@ -45,7 +45,7 @@ Não consegui abrir os arquivos `LOGO PROALFA.pdf`, `LOGO PROALFA.psd`, `APRESEN
 O Pró-Alfa RN fala **com quem faz a alfabetização acontecer**: professores, formadores, gestores e dirigentes municipais. A identidade combina duas camadas:
 
 1. **Camada lúdica e geométrica (OFICIAL).** Círculos, meios-círculos, triângulos, retângulos e raios de sol em cores chapadas e saturadas, que se sobrepõem nas bordas da peça. Remetem ao universo escolar (blocos, lápis, recortes) sem desenhar a infância de forma literal.
-2. **Camada institucional e informativa (OBSERVADO).** Um campo central calmo (a grande forma **areia**), títulos em sans geométrica, faixas de título em marinho e laranja e uma barra fixa com as assinaturas dos parceiros.
+2. **Camada institucional e informativa (OBSERVADO).** Um campo central calmo (a grande forma **areia**), títulos em sans geométrica, faixas de título em marinho e laranja e uma barra com as assinaturas dos parceiros, **suspensa por ora** por decisão da equipe.
 
 As peças publicadas acrescentam uma terceira camada:
 
@@ -62,7 +62,7 @@ O equilíbrio desejado é **cor nas bordas e clareza no centro**: alegria contid
 3. O **campo areia** (elipse ou placa arredondada) acolhendo o conteúdo.
 4. O **logo** com os raios ao redor e o lápis no lugar do "l" de "Alfa".
 5. **Faixas de título** retas, alternando marinho e laranja.
-6. A **barra de assinaturas** institucionais em placa areia arredondada, no rodapé.
+6. **Tipografia Outfit** em família única, escolhida por ser a mais próxima do descritivo do logo.
 7. **Pessoas reais sorrindo**, recortadas ou em foto, interagindo com as formas.
 8. A **palavra dividida em sílabas** ("Pro / fes / sor", "Estu / dan / te"), o gesto tipográfico que mais diretamente fala de alfabetização.
 9. A **textura de quadriculado de caderno**, sutil, sobre areia ou verde.
@@ -83,8 +83,8 @@ O equilíbrio desejado é **cor nas bordas e clareza no centro**: alegria contid
 
 ## Pendências: o que preciso receber para fechar o sistema
 
-1. **Arquivos finais do logo.** Já recebi as versões horizontal, vertical, símbolo (JPEG com fundo branco) e colorida com descritivo creme (PNG transparente). Também recebi o kit sobre fundo índigo (símbolo, horizontal, vertical e vertical compacta, em captura). Faltam os **arquivos de produção em PNG transparente ou SVG** de todas as versões, sobretudo com descritivo escuro para areia e creme, e a **versão branca ou monocromática**.
-2. **Nome da fonte original** usada no logo e nos títulos. Ela aparece nos PSDs. Até a confirmação, o guia adota **Montserrat**, a família compatível mais próxima, como PROPOSTA.
-3. **Logos dos parceiros** em alta resolução e a **ordem oficial da barra de assinaturas** (ver seção Marcas).
-4. **Banco de fotos reais** das formações e escolas, com autorização de uso de imagem.
-5. Se existir, o **manual de marca** original do Pró-Alfa RN.
+Resolvidas em 08/12/2026: arquivos de produção do logo (PNG transparente e SVG, incluindo branca e monocromática), fonte (Outfit, já que não existe arquivo original) e barra de parceiros (suspensa por ora).
+
+1. **Versão vertical do logo** em PNG transparente, se for usada com frequência (posso gerar a partir do kit).
+2. **Banco de fotos reais** das formações e escolas, com autorização de uso de imagem.
+3. Se existir, o **manual de marca** original do Pró-Alfa RN.

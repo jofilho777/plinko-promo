@@ -17,8 +17,8 @@
 | Apresentação institucional | 16:9, 1920 × 1080 | A (capa), E (conteúdo), D (dados) | Fundo creme nos slides de conteúdo |
 | Cartaz | A3 / A2, 300 dpi, CMYK, sangria de 3 mm | A, B | Margem de segurança de 10 mm |
 | Banner / roll-up | 80 × 200 cm, 150 dpi na escala final | A vertical | Logo no terço superior; nada abaixo de 60 cm |
-| Material pedagógico | A4, 300 dpi | E | Creme ou branco, Nunito Sans 11–12 pt |
-| Certificado | A4 paisagem, 300 dpi | A suave (formas só nas bordas) | Nome em Montserrat Bold; espaço para assinaturas e QR code |
+| Material pedagógico | A4, 300 dpi | E | Creme ou branco, Outfit 11–12 pt |
+| Certificado | A4 paisagem, 300 dpi | A suave (formas só nas bordas) | Nome em Outfit Bold; espaço para assinaturas e QR code |
 | Backdrop | Medida do local, 100 dpi na escala final | Padrão repetido de logo + formas | Logo na altura do rosto (1,40 a 1,80 m) |
 | Publicação impressa / digital | A4 ou 21 × 28 cm | A (capa), E (miolo) | Grid de 12 colunas, margem de 20 mm |
 

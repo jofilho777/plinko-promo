@@ -2,7 +2,7 @@
 
 ## Arquivo oficial recebido
 
-![Logo Pró-Alfa RN](/_blob/c92fb6579195c0787d0d2c346994f046)
+![Logo Pró-Alfa RN](logos/logo-proalfa-colorido-descritivo-claro.png)
 
 `logo-proalfa-colorido-descritivo-claro.png` (arquivo enviado: `PRO-ALFA_tela-2.png`). PNG de 840 × 672 px com fundo transparente. **Versão colorida com descritivo em creme.**
 
@@ -24,7 +24,7 @@
 
 **Em que fundo usar esta versão** (teste abaixo):
 
-![Teste do logo sobre os fundos da marca](/_blob/a45c35f5247c481d8cd6ddf63221c590)
+![Teste do logo sobre os fundos da marca](logos/teste-logo-sobre-fundos.png)
 
 | Fundo | Resultado | Uso |
 | --- | --- | --- |
@@ -35,11 +35,11 @@
 
 ## Versões com descritivo escuro e símbolo (recebidas em 08/12/2026)
 
-![Horizontal](/_blob/61e3bad1e8aead92b1c6ddb5a2c41c4e)
+![Horizontal](logos/logo-proalfa-horizontal-descritivo-escuro.jpg)
 
-![Vertical](/_blob/46c6faae8d18dd0482fab2566fbfc8a1)
+![Vertical](logos/logo-proalfa-vertical-descritivo-escuro.jpg)
 
-![Símbolo](/_blob/d59d40db884ca9c1606a0ec8a7bf7f91)
+![Símbolo](logos/logo-proalfa-simbolo.jpg)
 
 | Arquivo | Versão | Quando usar |
 | --- | --- | --- |
@@ -59,7 +59,7 @@
 
 As quatro versões aparecem sobre **índigo #23294D**, que é o fundo escuro oficial do logo: símbolo, horizontal, vertical e uma **vertical compacta** (só "RIO GRANDE DO NORTE" sob o símbolo, sem "Política Territorial…").
 
-![Horizontal fundo índigo](/_blob/94de4ffc49de69ffcc9568bf1cd11549)
+![Horizontal fundo índigo](logos/logo-proalfa-horizontal-fundo-indigo.jpg)
 
 | Arquivo (recorte da captura) | Versão |
 | --- | --- |
@@ -76,16 +76,37 @@ As quatro versões aparecem sobre **índigo #23294D**, que é o fundo escuro ofi
 
 São recortes de uma captura de tela (JPEG, com fundo índigo chapado). Servem para aplicar **sobre índigo** e como referência. Para produção, continuam pendentes os PNG transparentes ou SVG.
 
+## Arquivos de produção (PNG transparente e SVG, 08/12/2026)
+
+Gerados a partir do PNG oficial (`PRO-ALFA_tela-2.png`) por vetorização camada por camada, **sem redesenhar**: formas, proporções, lápis e raios foram mantidos; só a cor muda entre versões, e só para cores em que o logo já existe (índigo, creme, branco). PNG com 3000 px de largura (símbolo: 1500 px) e SVG vetorial.
+
+![Colorido, descritivo índigo](logos/producao/logo-proalfa-horizontal-colorido-descritivo-indigo.png)
+
+![Branco](logos/producao/logo-proalfa-horizontal-branco.png)
+
+| Arquivo | Versão | Fundos |
+| --- | --- | --- |
+| `logo-proalfa-horizontal-colorido-descritivo-indigo` | Colorida, descritivo índigo #23294D | **Versão principal.** Branco, creme, areia |
+| `logo-proalfa-horizontal-colorido-descritivo-creme` | Colorida, descritivo creme #FEE6CC | Verde-alfa, índigo |
+| `logo-proalfa-horizontal-branco` | Tudo branco | Fotos, azul-alfa, marinho, vermelho, coral |
+| `logo-proalfa-horizontal-monocromatico-indigo` | Tudo índigo | Impressão em 1 cor, carimbos, fundos claros sem cor |
+| `logo-proalfa-simbolo-colorido` | Símbolo, cores oficiais | Avatar, selo de canto, fundos claros |
+| `logo-proalfa-simbolo-branco` | Símbolo branco | Faixa verde, fotos, fundos escuros |
+
+**Ressalva:** são redesenhos fiéis a partir de um PNG de 840 px, não o vetor original. Atendem a digital e impressos até A3. Para fachada, banner grande ou gráfica que exija o vetor original, pedir o arquivo-fonte se ele aparecer.
+
 ## Mapa de versões por fundo
 
-| Fundo | Versão indicada | Situação do arquivo |
+| Fundo | Versão indicada | Arquivo |
 | --- | --- | --- |
-| Branco | Horizontal, vertical ou símbolo com descritivo escuro | Disponível (JPEG) |
-| Areia, creme | Horizontal ou vertical com descritivo escuro | **Falta PNG transparente** |
-| Verde-alfa | Colorida com descritivo creme | Disponível (PNG transparente) |
-| Índigo #23294D | Colorida com descritivo creme (horizontal, vertical, compacta ou símbolo) | Disponível (recortes JPEG sobre índigo; PNG transparente da horizontal) |
-| Marinho, azul-alfa, fotos | Versão branca (monocromática) | **Não recebida**. Até lá: placa índigo ou branca atrás do logo colorido |
-| Impressão 1 cor | Versão monocromática | **Não recebida** |
+| Branco, creme, areia | Colorida com descritivo índigo | `horizontal-colorido-descritivo-indigo` |
+| Verde-alfa | Colorida com descritivo creme, ou símbolo branco | `horizontal-colorido-descritivo-creme`, `simbolo-branco` |
+| Índigo #23294D | Colorida com descritivo creme | `horizontal-colorido-descritivo-creme` |
+| Marinho, azul-alfa, vermelho, coral, fotos | Branca | `horizontal-branco`, `simbolo-branco` |
+| Laranja-sol | Monocromática índigo (os raios laranja somem) | `horizontal-monocromatico-indigo` |
+| Impressão 1 cor | Monocromática índigo | `horizontal-monocromatico-indigo` |
+
+A versão **vertical** em PNG transparente ainda não foi gerada: até lá, usar a horizontal ou os recortes do kit.
 
 ## Logo Pró-Alfa RN: versões e regras
 
@@ -110,29 +131,13 @@ São recortes de uma captura de tela (JPEG, com fundo índigo chapado). Servem p
 - **Posição preferencial:** canto superior esquerdo, ou centro superior nos stories. Uma única vez por peça. Em carrosséis, na capa e no último card. Nos cards intermediários, opcional e pequeno.
 - Sobre foto, apenas em área calma. Se faltar contraste, colocar sobre a **placa areia**.
 
-## Barra de assinaturas institucionais (OBSERVADO)
+## Barra de assinaturas institucionais: SUSPENSA POR ORA
 
-Aparece no rodapé de quase todas as peças, numa placa areia ou branca de cantos arredondados.
+Decisão da equipe (08/12/2026): **as peças não levam a barra de parceiros por enquanto.** O rodapé fica livre ou recebe só link, data ou @proalfarn, em Outfit, sem placa.
 
-Composição observada (Selo CNCA e Live 1, 2024):
-
-- **Linha 1:** FGV DGPE · Undime RN · Governo do RN (SEEC) · Compromisso Nacional Criança Alfabetizada | Ministério da Educação · Governo Federal
-- **Linha 2:** UERN · IFRN · Instituto Kennedy · UFERSA · UFRN
-
-Variação observada em 2025 (Dia Nacional da Alfabetização, Convite, Programação): as universidades na **primeira linha** (UFRN · IFRN · UFERSA · UERN · Instituto Kennedy) e FGV · Undime · Governo do RN · CNCA | MEC · Governo Federal na segunda. Às vezes numa faixa branca de largura total, às vezes numa placa branca ou areia arredondada.
+Registro do que foi OBSERVADO, para quando a barra voltar: ela aparecia no rodapé numa placa areia ou branca arredondada, com FGV DGPE, Undime RN, Governo do RN (SEEC), Compromisso Nacional Criança Alfabetizada | MEC, Governo Federal e as universidades (UFRN, IFRN, UFERSA, UERN, Instituto Kennedy), com ordem variando entre peças. Se voltar, a composição e a ordem precisam ser confirmadas antes de cada peça, com logos originais e equalização óptica.
 
 Grafia: a marca é **Pró-Alfa RN**, com acento no "Pró" e sem acento no "Alfa". A peça "Chegamos no Instagram" grafou "Pro-Álfa RN": é erro e não deve se repetir.
-
-A Chamada Pública usou uma versão reduzida: Undime RN · Governo do RN · Criança Alfabetizada · Governo Federal.
-
-**Regras:**
-
-- A **composição e a ordem** dependem da ação e dos parceiros envolvidos. **Confirmar sempre** antes de cada peça. Não presumo parceiros.
-- Logos sempre em versão original, em cor ou monocromáticos, todos no mesmo modo.
-- **Equalização óptica:** igualar a área visual dos logos, não a largura.
-- Respiro mínimo entre logos igual a meia altura do maior logo.
-- Fios separadores verticais finos, só onde a marca do parceiro já os exige (MEC | Governo Federal).
-- Altura da barra: 8–12% da peça.
 
 ## Selos e marcas de terceiros
 

@@ -1,6 +1,6 @@
 # Possibilidades de composição
 
-Seis famílias de layout. Todas pertencem ao mesmo sistema (paleta, formas, faixas, assinaturas), mas cada uma serve a um tipo de conteúdo. **Escolher pela mensagem, não por hábito.**
+Seis famílias de layout. Todas pertencem ao mesmo sistema (paleta, formas, faixas, logo), mas cada uma serve a um tipo de conteúdo. **Escolher pela mensagem, não por hábito.**
 
 ![Referência: Selo CNCA](/_blob/567083941a5145c360bd86d8b412a175)
 
@@ -25,14 +25,14 @@ Placa do logo no canto, faixa de formas lateral, título do programa em caixa-al
 
 ## G · Janela comemorativa (OBSERVADO: Dia do Professor, Dia do Estudante)
 
-![Referência: Dia do Professor](/_blob/4d373f64730d1b338a511e569549f613)
+![Referência: Dia do Professor](referencias/feed-dia-do-professor.jpg)
 
-A **janela** areia ocupa cerca de metade da largura à esquerda, de cima até perto da base, com a data e os ícones no topo, o logo colorido, o rótulo laranja "FELIZ DIA DO" e a palavra em sílabas. À direita fica a foto da pessoa, com círculo vermelho e bloco azul atrás. Nos cantos, formas verde e laranja aparecem por trás da janela. A barra de assinaturas fica sobre a foto, na base.
+A **janela** areia ocupa cerca de metade da largura à esquerda, de cima até perto da base, com a data e os ícones no topo, o logo colorido, o rótulo laranja "FELIZ DIA DO" e a palavra em sílabas. À direita fica a foto da pessoa, com círculo vermelho e bloco azul atrás. Nos cantos, formas verde e laranja aparecem por trás da janela. Na base, rodapé livre (barra de parceiros suspensa por ora).
 **Para:** datas comemorativas, em série. É o modelo mais maduro da marca: manter como padrão de datas.
 
 ## H · Faixa superior (OBSERVADO: Dia Nacional da Alfabetização, Programação)
 
-Faixa de formas no topo com o símbolo branco sobre verde, título em caixa-alta azul centralizado, conteúdo (foto com auréola de sol ou tabela) e barra de assinaturas na base.
+Faixa de formas no topo com o símbolo branco sobre verde, título em caixa-alta azul centralizado, conteúdo (foto com auréola de sol ou tabela) e rodapé opcional com link ou data.
 **Para:** datas institucionais, programações, agendas e comunicados com muita informação.
 
 ## I · Agenda (OBSERVADO: Convite, Programação)
@@ -42,12 +42,12 @@ Fundo areia quadriculado, logo colorido, título, texto de contexto e **caixa de
 
 ## D · Dado em destaque (PROPOSTA)
 
-Fundo creme ou marinho, um número grande, rótulo em caixa-alta, uma linha de contexto, fonte do dado, um raio de sol parcial no canto e barra de assinaturas.
+Fundo creme ou marinho, um número grande, rótulo em caixa-alta, uma linha de contexto, fonte do dado, um raio de sol parcial no canto e o logo.
 **Para:** resultados, indicadores, balanços. Calmo e institucional.
 
 ## E · Editorial / texto (PROPOSTA)
 
-Fundo creme, título à esquerda em marinho, corpo em Nunito Sans, uma única forma cortada no canto e numeração do card ("2/6").
+Fundo creme, título à esquerda em marinho, corpo em Outfit 400, uma única forma cortada no canto e numeração do card ("2/6").
 **Para:** carrosséis explicativos, orientações, comunicados longos, conteúdo pedagógico.
 
 ## F · Bloco de cor (PROPOSTA)
@@ -60,11 +60,11 @@ Peça dividida em 2 ou 3 blocos chapados (ex.: verde-alfa + areia), com o texto 
 - Alterne a **cor dominante** entre peças seguidas: verde, depois azul, depois areia, depois marinho.
 - Alterne o **lado** das formas e da foto.
 - Escolha **um elemento-protagonista** por peça: foto, número, título ou forma.
-- Mantenha fixos: paleta, tipografia, faixa de título, logo e barra de assinaturas.
+- Mantenha fixos: paleta, tipografia, faixa de título e logo.
 
 ## Carrosséis
 
 - **Capa:** família A ou B, com título curto e logo.
 - **Internos:** família E ou F, mesmo fundo e mesmo eixo, com numeração.
-- **Último card:** chamada à ação (pílula de link) e barra de assinaturas.
+- **Último card:** chamada à ação (pílula de link) e logo.
 - Uma forma pode **atravessar** de um card para o outro e criar continuidade ao deslizar.

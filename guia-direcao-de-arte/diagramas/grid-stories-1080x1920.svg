@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="540" height="960" font-family="Montserrat, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="540" height="960" font-family="Outfit, Arial, sans-serif">
 <rect width="1080" height="1920" fill="#FFDCAF"/>
 <rect x="80.0" y="80" width="133.3" height="1760" fill="#00AF7C" fill-opacity=".14"/>
 <rect x="237.3" y="80" width="133.3" height="1760" fill="#00AF7C" fill-opacity=".14"/>
@@ -6,16 +6,16 @@
 <rect x="552.0" y="80" width="133.3" height="1760" fill="#00AF7C" fill-opacity=".14"/>
 <rect x="709.3" y="80" width="133.3" height="1760" fill="#00AF7C" fill-opacity=".14"/>
 <rect x="866.7" y="80" width="133.3" height="1760" fill="#00AF7C" fill-opacity=".14"/>
-<rect x="80" y="80" width="920" height="1760" fill="none" stroke="#023B69" stroke-width="3" stroke-dasharray="14 10"/>
+<rect x="80" y="80" width="920" height="1760" fill="none" stroke="#23294D" stroke-width="3" stroke-dasharray="14 10"/>
 <rect x="0" y="0" width="1080" height="250" fill="#FF382D" fill-opacity=".18"/>
 <rect x="0" y="1580" width="1080" height="340" fill="#FF382D" fill-opacity=".18"/>
 <rect x="80" y="270" width="920" height="180" fill="#FFFFFF" fill-opacity=".85" rx="16"/>
-<text x="108" y="372.0" font-size="34" font-weight="700" fill="#023B69">Marca</text>
+<text x="108" y="372.0" font-size="34" font-weight="700" fill="#23294D">Logo</text>
 <rect x="80" y="480" width="920" height="700" fill="#FFF4E6" fill-opacity=".85" rx="16"/>
-<text x="108" y="842.0" font-size="34" font-weight="700" fill="#023B69">Mensagem principal</text>
+<text x="108" y="842.0" font-size="34" font-weight="700" fill="#23294D">Mensagem principal</text>
 <rect x="80" y="1200" width="920" height="300" fill="#FFF4E6" fill-opacity=".85" rx="16"/>
-<text x="108" y="1362.0" font-size="34" font-weight="700" fill="#023B69">Imagem / chamada</text>
+<text x="108" y="1362.0" font-size="34" font-weight="700" fill="#23294D">Imagem / chamada</text>
 <rect x="80" y="1520" width="920" height="50" fill="#FFFFFF" fill-opacity=".85" rx="16"/>
-<text x="108" y="1557.0" font-size="34" font-weight="700" fill="#023B69">Assinaturas</text>
-<text x="80" y="56" font-size="30" font-weight="700" fill="#023B69">Stories 1080 × 1920 · área segura 250 (topo) / 340 (base)</text>
+<text x="108" y="1557.0" font-size="34" font-weight="700" fill="#23294D">Rodapé</text>
+<text x="80" y="56" font-size="30" font-weight="700" fill="#23294D">Stories 1080 × 1920 · área segura 250 (topo) / 340 (base)</text>
 </svg>

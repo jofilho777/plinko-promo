@@ -3,7 +3,7 @@
 ## Sempre
 
 - Preservar a identidade oficial: logo original, paleta e fundos.
-- Uma mensagem principal por peça, com hierarquia clara: título → apoio → ação → assinaturas.
+- Uma mensagem principal por peça, com hierarquia clara: título → apoio → ação → logo.
 - Contraste aprovado (ver Paleta). Texto mínimo de 24 px no feed.
 - Fotos reais e autorizadas, sem alterar pessoas.
 - Conferir **nomes, cargos, datas, números, links e parceiros** com a fonte antes de entregar.
@@ -31,9 +31,9 @@
 | Grafia "Pro-Álfa RN" | Chegamos no Instagram | Sempre **Pró-Alfa RN** |
 | Texto com contorno preto e efeito de adesivo | Convite, Resultados | Texto chapado; placa de fundo se faltar contraste |
 | Sombra projetada em botão | Chegamos no Instagram | Botão chapado |
-| Logos dos parceiros sobre formas coloridas | Programação | Barra de assinaturas sempre em fundo liso |
+| Logos dos parceiros sobre formas coloridas | Programação | Barra de parceiros suspensa por ora; logos e selos sempre em fundo liso |
 | Texto branco pequeno sobre verde claro | Resultados | Texto marinho, ou branco sobre placa marinho |
-| Fontes humanistas condensadas fora do sistema | Convite, Chegamos no Instagram | Montserrat e Nunito Sans |
+| Fontes humanistas condensadas fora do sistema | Convite, Chegamos no Instagram | Só Outfit |
 | Formato 4:5 ou quadrado | Várias | Padrão atual: **3:4 (1080 × 1440)** |
 | Fotos com aparência de IA ou de banco genérico | Resultados, Instagram, Chamada Pública | Fotos reais da rede do RN |
 

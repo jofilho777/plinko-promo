@@ -7,7 +7,7 @@
 | Token | HEX | Papel |
 | --- | --- | --- |
 | `verde-alfa` | **#00AF7C** | Cor-base do fundo geométrico e molduras |
-| `areia` | **#FFDCAF** | Campo central de leitura e barra de assinaturas |
+| `areia` | **#FFDCAF** | Campo central de leitura e placa do logo |
 | `azul-alfa` | **#0074B8** | "Alfa" do logo e fundos fotográficos |
 | `coral` | **#FF7643** | Formas (leques e meios-círculos) |
 | `laranja-sol` | **#FF9E00** | "Pró" do logo, raios de sol, triângulos e faixas de destaque |

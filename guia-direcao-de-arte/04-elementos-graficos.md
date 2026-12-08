@@ -24,7 +24,7 @@
 | **Etiqueta** | Retângulo branco com raio de 8 px e texto `rotulo-caixa-alta` em marinho ("86 MUNICÍPIOS") |
 | **Pílula de link** | Pílula branca com URL em negrito, para chamada à ação |
 | **Placa do logo** | Retângulo areia com raio de 40 px, encostado no canto, para o logo colorido |
-| **Barra de assinaturas** | Placa areia ou branca com raio de cerca de 40 px, contendo os logos dos parceiros |
+| **Barra de assinaturas** | Placa areia ou branca com raio de cerca de 40 px, contendo os logos dos parceiros. **Suspensa por ora**: não usar até nova orientação |
 | **Foto circular com anel** | Retrato em círculo com anel verde-alfa de 6–8 px (palestrantes) |
 | **Cartão com contorno** | Retângulo de raio 40 px com contorno verde-alfa de 4 px, sem preenchimento, ligado à foto circular |
 | **Lápis 3D** | Lápis fotográfico ou 3D usado como objeto de cena (Selo CNCA) |
@@ -62,5 +62,5 @@
 - Ângulos livres, mas sem girar formas a cada peça só por variar. Mantenha a energia.
 - **Peças institucionais e de dados:** reduzir a 1 ou 2 formas e um raio de sol parcial.
 - **Peças festivas e de celebração:** fundo oficial completo.
-- Nunca sobre rosto, texto ou logo. Na Programação, as formas passam por trás dos logos dos parceiros e comprometem a leitura: a barra de assinaturas precisa de **fundo liso** (placa areia ou branca).
+- Nunca sobre rosto, texto ou logo. Na Programação, as formas passam por trás dos logos dos parceiros e comprometem a leitura: qualquer logo ou selo precisa de **fundo liso** (placa areia ou branca).
 - O quadriculado é sempre **sutil**. Se competir com o texto, remover.
