@@ -36,7 +36,7 @@ Peças publicadas no Instagram, enviadas pela equipe em 08/12/2026:
 
 A análise peça a peça está na seção **Análise das peças publicadas**.
 
-Logo oficial recebido da equipe: `PRO-ALFA_tela-2.png` (versão colorida, descritivo creme). Ver Marcas.
+Logos oficiais recebidos da equipe: `PRO-ALFA_tela-2.png` (colorida, descritivo creme, PNG transparente) e as versões horizontal, vertical e símbolo com descritivo escuro (JPEG com fundo branco). Ver Marcas.
 
 Não consegui abrir os arquivos `LOGO PROALFA.pdf`, `LOGO PROALFA.psd`, `APRESENTAÇÃO LOGO.psd` e os PSDs de certificados e carrosséis: são grandes demais para o conector ou estão em formato fechado. A descrição da marca abaixo vem das aplicações em que ela aparece. Veja **Pendências**.
 
@@ -82,7 +82,7 @@ O equilíbrio desejado é **cor nas bordas e clareza no centro**: alegria contid
 
 ## Pendências: o que preciso receber para fechar o sistema
 
-1. **Demais versões do logo.** Recebi a versão colorida com descritivo creme, que serve para fundo verde. Faltam a **versão com descritivo escuro** (para fundos claros), a **branca** e, se existir, a vertical, de preferência em SVG ou PNG transparente de alta resolução.
+1. **Arquivos finais do logo.** Já recebi as versões horizontal, vertical, símbolo (JPEG com fundo branco) e colorida com descritivo creme (PNG transparente). Faltam as **versões com descritivo escuro em PNG transparente ou SVG**, para aplicar sobre areia, creme e fotos, e a **versão branca ou monocromática**.
 2. **Nome da fonte original** usada no logo e nos títulos. Ela aparece nos PSDs. Até a confirmação, o guia adota **Montserrat**, a família compatível mais próxima, como PROPOSTA.
 3. **Logos dos parceiros** em alta resolução e a **ordem oficial da barra de assinaturas** (ver seção Marcas).
 4. **Banco de fotos reais** das formações e escolas, com autorização de uso de imagem.

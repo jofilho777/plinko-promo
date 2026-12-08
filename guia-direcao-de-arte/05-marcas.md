@@ -33,7 +33,37 @@
 | marinho, azul-alfa | "Alfa" em azul desaparece | **Não usar** |
 | branco, creme, areia | O descritivo creme desaparece | **Não usar** |
 
-Para fundos claros, a marca precisa da **versão com descritivo escuro** (marinho ou grafite), que aparece na Live 1 e no Dia do Professor. Para fundos azuis e fotos, precisa da **versão branca** (Selo CNCA). Esses arquivos ainda não foram recebidos.
+## Versões com descritivo escuro e símbolo (recebidas em 08/12/2026)
+
+![Horizontal](/_blob/61e3bad1e8aead92b1c6ddb5a2c41c4e)
+
+![Vertical](/_blob/46c6faae8d18dd0482fab2566fbfc8a1)
+
+![Símbolo](/_blob/d59d40db884ca9c1606a0ec8a7bf7f91)
+
+| Arquivo | Versão | Quando usar |
+| --- | --- | --- |
+| `logo-proalfa-horizontal-descritivo-escuro.jpg` | Horizontal: símbolo à esquerda, descritivo à direita, alinhado pela base de "Alfa" | **Versão principal.** Cabeçalhos de cards, placa do logo, slides e formatos horizontais. |
+| `logo-proalfa-vertical-descritivo-escuro.jpg` | Vertical: descritivo centralizado sob o símbolo, alinhado à esquerda com ele | Stories, cartazes, capas, certificados e espaços estreitos e altos |
+| `logo-proalfa-simbolo.jpg` | Símbolo isolado ("Pró Alfa", lápis e raios) | Espaços pequenos, avatar, selo de canto, marca-d'água e peças em série em que o descritivo já aparece |
+
+**Descritivo escuro:** a cor é um **azul-índigo muito escuro (≈ #24284B)**. "Política Territorial de / Alfabetização de Crianças" vem em negrito e "RIO GRANDE DO NORTE" em peso fino, caixa-alta e espaçamento largo. Contraste sobre areia e branco acima de 12:1.
+
+**Atenção: estes três arquivos são JPEG com fundo branco** (capturas de tela). Por isso:
+
+- só podem ser aplicados **sobre branco** ou dentro de uma placa branca;
+- **não recortar o fundo** à mão: a borda fica serrilhada e altera o desenho;
+- as cores sofreram desvio na captura (laranja ≈ #EAA240, azul ≈ #3571AF, contra #F59D1A e #1173B3 no PNG oficial). Para peças finais, preferir os arquivos originais.
+
+## Mapa de versões por fundo
+
+| Fundo | Versão indicada | Situação do arquivo |
+| --- | --- | --- |
+| Branco | Horizontal, vertical ou símbolo com descritivo escuro | Disponível (JPEG) |
+| Areia, creme | Horizontal ou vertical com descritivo escuro | **Falta PNG transparente** |
+| Verde-alfa | Colorida com descritivo creme | Disponível (PNG transparente) |
+| Marinho, azul-alfa, fotos | Versão branca (monocromática) | **Não recebida** |
+| Impressão 1 cor | Versão monocromática | **Não recebida** |
 
 ## Logo Pró-Alfa RN: versões e regras
 
@@ -46,7 +76,7 @@ Para fundos claros, a marca precisa da **versão com descritivo escuro** (marinh
 | --- | --- | --- |
 | **Colorida**: "Pró" e raios em laranja-sol, "Alfa" em azul-alfa, "RIO GRANDE DO NORTE" em grafite | Thumb da Live 1, sobre placa areia | Fundos claros (areia, creme, branco) |
 | **Branca**: tudo em branco, com descritivo à direita | Selo CNCA, sobre foto azul | Fundos escuros, azuis ou fotográficos com área calma |
-| **Compacta**: logo com "RIO GRANDE DO NORTE" abaixo, sem "Política Territorial…" | Thumb da Live 1 | Espaços pequenos e formatos horizontais |
+| **Compacta**: logo com "RIO GRANDE DO NORTE" abaixo, sem "Política Territorial…" | Thumb da Live 1 | Uso antigo, sem arquivo oficial recebido. Preferir a versão vertical ou o símbolo. |
 | **Símbolo branco** (só "Pró Alfa" com os raios, sem descritivo) | Faixa superior verde (Dia Nacional, Programação) | Sobre verde-alfa, quando o descritivo já aparece em outro lugar ou a peça é de série |
 
 **Regras:**
